@@ -1,4 +1,4 @@
-![Delray Bennett — Technical Portfolio](banner.png)
+![Delray Bennett — Technical Portfolio](Delray%20Bennett%20technical%20portfolio%20banner.png)
 
 ## Behind the Technology
 
