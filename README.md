@@ -14,15 +14,18 @@ My approach is simple: **Diagnose. Resolve. Secure. Verify.**
 
 ### Northstar Medical Group | Active Directory & RBAC
 
-Designed and deployed a simulated enterprise identity environment featuring:
+Designed and deployed an Active Directory environment for a fictional healthcare organization, focusing on identity management, employee onboarding, access control, and incident resolution.
 
-- Windows Server and Active Directory infrastructure
-- Departmental organizational units and security groups
-- Provisioning of 15 user accounts
-- Role-based access control
-- Identity incident investigation and remediation
+**Key accomplishments:**
+- Configured a Windows Server domain controller.
+- Designed departmental organizational units and security groups.
+- Provisioned 15 user accounts.
+- Implemented role-based access control and least-privilege principles.
+- Investigated and resolved a simulated identity and access incident.
 
-[Explore the project](https://github.com/skynet-del/Northstar-Basic-Employee-Onboarding-AD-RBAC)
+**Technologies:** Windows Server, Active Directory, VirtualBox, RBAC
+
+[Project Documentation](https://github.com/skynet-del/Northstar-Basic-Employee-Onboarding-AD-RBAC) | [Video Walkthrough](https://www.loom.com/share/63113e74a9df4afb9a4b1a01c90b7d3b)
 
 ### IT & Security Portfolio
 
