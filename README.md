@@ -10,7 +10,7 @@ My current goal is to grow in IT support and infrastructure industry, with a lon
 This space is where I put my ideas into practice, document my experiences, and share what I've learned.
 My approach is simple: **Diagnose. Resolve. Secure. Verify.**
 
-## Completed Work
+## Featured Project
 
 ### Northstar Medical Group | Active Directory & RBAC
 
@@ -27,11 +27,11 @@ Designed and deployed an Active Directory environment for a fictional healthcare
 
 [Project Documentation](https://github.com/skynet-del/Northstar-Basic-Employee-Onboarding-AD-RBAC) | [Video Walkthrough](https://www.loom.com/share/63113e74a9df4afb9a4b1a01c90b7d3b)
 
-### IT & Security Portfolio
+## Project Library
 
-A collection of independent labs, technical documentation, security assessments, and professional simulations.
+Explore my collection of independent projects, technical case studies, and professional simulations across IT support, identity management, and cybersecurity.
 
-[Explore the portfolio](https://github.com/skynet-del/IT-Security-Portfolio)
+[Browse My Project Library](https://github.com/skynet-del/IT-Security-Portfolio)
 
 ## Technical Focus
 
