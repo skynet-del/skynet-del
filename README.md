@@ -1,14 +1,16 @@
 ![Delray Bennett — Technical Portfolio](Delray%20Bennett%20technical%20portfolio%20banner.png)
 
-## Behind the Technology
+## A Little About Me
+I'm Delray Bennett. I like understanding how things work, solving problems, and taking on challenges that push me beyond what I already know. Patience, curiosity, and persistence are a big part of who I am.
 
-I'm Delray Bennett, a Computer Science student building a career at the intersection of IT support, identity and access management, and cybersecurity.
+I hold CompTIA Security+, AWS Certified Cloud Practitioner, and Google Cybersecurity credentials. I'm currently pursuing my Computer Science degree, CompTIA A+, and Network+.
 
-I'm driven by curiosity, continuous improvement, and a desire to understand not just how technology works, but why it fails and how it can be secured.
+My current goal is to grow in IT support and infrastructure industry, with a long-term focus on identity and access management and cloud security. I'm working toward these goals through practical projects that reflect real-world enterprise environments.
 
+This space is where I put my ideas into practice, document my experiences, and share what I've learned.
 My approach is simple: **Diagnose. Resolve. Secure. Verify.**
 
-## Selected Work
+## Completed Work
 
 ### Northstar Medical Group | Active Directory & RBAC
 
